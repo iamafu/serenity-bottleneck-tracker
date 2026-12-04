@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:20:13Z",
+  "generated_at": "2026-12-04T10:55:34Z",
   "source": "yan-labs/serenity-aleabitoreddit (public tweet-mention archive)",
   "disclaimer": "Research/education only. Not financial advice. Not affiliated with Serenity/@aleabitoreddit.",
   "tickers": [
@@ -307,16 +307,7 @@
       "first_seen": "2025-11-25",
       "last_seen": "2026-11-26",
       "price": {
-        "ticker": "SNDK",
-        "provider": "yfinance",
-        "last": 101.12,
-        "last_date": "2026-12-03",
-        "range_pos_6mo_pct": 4,
-        "pct_off_6mo_high": -65.6,
-        "ret_1m_pct": -35.6,
-        "ret_3m_pct": -46.0,
-        "above_sma50": false,
-        "stage": "downtrend/basing"
+        "error": "cannot convert float NaN to integer"
       }
     },
     {
@@ -617,12 +608,12 @@
       "price": {
         "ticker": "EWY",
         "provider": "yfinance",
-        "last": 155.13,
+        "last": 155.19,
         "last_date": "2026-12-03",
         "range_pos_6mo_pct": 33,
-        "pct_off_6mo_high": -29.8,
+        "pct_off_6mo_high": -29.7,
         "ret_1m_pct": 2.0,
-        "ret_3m_pct": -17.9,
+        "ret_3m_pct": -17.8,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -956,9 +947,9 @@
         "last": 0.4,
         "last_date": "2026-12-03",
         "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -79.0,
-        "ret_1m_pct": -29.2,
-        "ret_3m_pct": -67.0,
+        "pct_off_6mo_high": -78.8,
+        "ret_1m_pct": -28.6,
+        "ret_3m_pct": -66.7,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
