@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:50:28Z",
+  "generated_at": "2026-12-15T15:55:26Z",
   "source": "yan-labs/serenity-aleabitoreddit (public tweet-mention archive)",
   "disclaimer": "Research/education only. Not financial advice. Not affiliated with Serenity/@aleabitoreddit.",
   "tickers": [
@@ -11,12 +11,12 @@
       "price": {
         "ticker": "NBIS",
         "provider": "yfinance",
-        "last": 84.29,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 4,
-        "pct_off_6mo_high": -71.9,
-        "ret_1m_pct": -34.5,
-        "ret_3m_pct": -59.4,
+        "last": 86.12,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 5,
+        "pct_off_6mo_high": -71.3,
+        "ret_1m_pct": -19.6,
+        "ret_3m_pct": -60.5,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -39,12 +39,12 @@
       "price": {
         "ticker": "NVDA",
         "provider": "yfinance",
-        "last": 127.53,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 3,
-        "pct_off_6mo_high": -47.6,
-        "ret_1m_pct": -23.3,
-        "ret_3m_pct": -39.9,
+        "last": 120.93,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -50.3,
+        "ret_1m_pct": -22.6,
+        "ret_3m_pct": -44.9,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -57,12 +57,12 @@
       "price": {
         "ticker": "LITE",
         "provider": "yfinance",
-        "last": 574.78,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 20,
-        "pct_off_6mo_high": -49.7,
-        "ret_1m_pct": -8.0,
-        "ret_3m_pct": -31.5,
+        "last": 596.03,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 23,
+        "pct_off_6mo_high": -47.9,
+        "ret_1m_pct": 9.2,
+        "ret_3m_pct": -33.3,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -75,12 +75,12 @@
       "price": {
         "ticker": "AXTI",
         "provider": "yfinance",
-        "last": 33.66,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -71.2,
-        "ret_1m_pct": -22.7,
-        "ret_3m_pct": -41.7,
+        "last": 32.17,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 6,
+        "pct_off_6mo_high": -67.3,
+        "ret_1m_pct": -16.4,
+        "ret_3m_pct": -52.5,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -93,12 +93,12 @@
       "price": {
         "ticker": "AAOI",
         "provider": "yfinance",
-        "last": 34.99,
-        "last_date": "2026-12-11",
+        "last": 31.25,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 1,
-        "pct_off_6mo_high": -82.2,
-        "ret_1m_pct": -33.8,
-        "ret_3m_pct": -63.3,
+        "pct_off_6mo_high": -82.4,
+        "ret_1m_pct": -30.8,
+        "ret_3m_pct": -68.1,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -111,12 +111,12 @@
       "price": {
         "ticker": "IREN",
         "provider": "yfinance",
-        "last": 12.06,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 1,
-        "pct_off_6mo_high": -80.9,
-        "ret_1m_pct": -38.1,
-        "ret_3m_pct": -71.0,
+        "last": 12.11,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 2,
+        "pct_off_6mo_high": -80.4,
+        "ret_1m_pct": -26.1,
+        "ret_3m_pct": -72.1,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -129,12 +129,12 @@
       "price": {
         "ticker": "GOOGL",
         "provider": "yfinance",
-        "last": 268.85,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 6,
-        "pct_off_6mo_high": -30.1,
-        "ret_1m_pct": -10.0,
-        "ret_3m_pct": -22.1,
+        "last": 265.45,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 3,
+        "pct_off_6mo_high": -31.0,
+        "ret_1m_pct": -6.4,
+        "ret_3m_pct": -23.6,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -147,12 +147,12 @@
       "price": {
         "ticker": "MSFT",
         "provider": "yfinance",
-        "last": 439.91,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 43,
-        "pct_off_6mo_high": -21.3,
-        "ret_1m_pct": -15.9,
-        "ret_3m_pct": -11.5,
+        "last": 427.83,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 37,
+        "pct_off_6mo_high": -23.5,
+        "ret_1m_pct": -17.4,
+        "ret_3m_pct": -14.0,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -165,12 +165,12 @@
       "price": {
         "ticker": "META",
         "provider": "yfinance",
-        "last": 687.34,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 64,
-        "pct_off_6mo_high": -11.9,
-        "ret_1m_pct": 10.2,
-        "ret_3m_pct": 2.6,
+        "last": 669.6,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 57,
+        "pct_off_6mo_high": -14.1,
+        "ret_1m_pct": 6.9,
+        "ret_3m_pct": -1.9,
         "above_sma50": true,
         "stage": "range/neutral"
       }
@@ -183,12 +183,12 @@
       "price": {
         "ticker": "COHR",
         "provider": "yfinance",
-        "last": 255.83,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 34,
-        "pct_off_6mo_high": -41.8,
-        "ret_1m_pct": 10.2,
-        "ret_3m_pct": -5.7,
+        "last": 252.83,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 33,
+        "pct_off_6mo_high": -42.5,
+        "ret_1m_pct": 24.3,
+        "ret_3m_pct": -14.6,
         "above_sma50": true,
         "stage": "range/neutral"
       }
@@ -201,12 +201,12 @@
       "price": {
         "ticker": "AMZN",
         "provider": "yfinance",
-        "last": 252.39,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 44,
-        "pct_off_6mo_high": -12.1,
-        "ret_1m_pct": -5.6,
-        "ret_3m_pct": 1.6,
+        "last": 254.03,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 46,
+        "pct_off_6mo_high": -11.5,
+        "ret_1m_pct": -1.4,
+        "ret_3m_pct": 1.1,
         "above_sma50": false,
         "stage": "range/neutral"
       }
@@ -219,12 +219,12 @@
       "price": {
         "ticker": "MRVL",
         "provider": "yfinance",
-        "last": 148.86,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 15,
-        "pct_off_6mo_high": -54.9,
-        "ret_1m_pct": -9.5,
-        "ret_3m_pct": -32.9,
+        "last": 151.97,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 16,
+        "pct_off_6mo_high": -53.9,
+        "ret_1m_pct": 4.5,
+        "ret_3m_pct": -36.9,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -237,12 +237,12 @@
       "price": {
         "ticker": "TSM",
         "provider": "yfinance",
-        "last": 330.97,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -32.1,
-        "ret_1m_pct": -18.4,
-        "ret_3m_pct": -20.0,
+        "last": 319.64,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -34.4,
+        "ret_1m_pct": -14.4,
+        "ret_3m_pct": -25.7,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -255,12 +255,12 @@
       "price": {
         "ticker": "MU",
         "provider": "yfinance",
-        "last": 756.75,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 30,
-        "pct_off_6mo_high": -39.7,
-        "ret_1m_pct": -5.2,
-        "ret_3m_pct": -18.4,
+        "last": 764.84,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 31,
+        "pct_off_6mo_high": -39.1,
+        "ret_1m_pct": 6.4,
+        "ret_3m_pct": -21.8,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -273,12 +273,12 @@
       "price": {
         "ticker": "CRWV",
         "provider": "yfinance",
-        "last": 40.75,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 4,
-        "pct_off_6mo_high": -66.6,
-        "ret_1m_pct": -28.0,
-        "ret_3m_pct": -49.6,
+        "last": 41.4,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 5,
+        "pct_off_6mo_high": -66.1,
+        "ret_1m_pct": -17.0,
+        "ret_3m_pct": -48.2,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -291,12 +291,12 @@
       "price": {
         "ticker": "AVGO",
         "provider": "yfinance",
-        "last": 350.8,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 47,
-        "pct_off_6mo_high": -18.9,
-        "ret_1m_pct": -3.7,
-        "ret_3m_pct": 3.4,
+        "last": 352.11,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 48,
+        "pct_off_6mo_high": -18.6,
+        "ret_1m_pct": 5.6,
+        "ret_3m_pct": 1.4,
         "above_sma50": true,
         "stage": "range/neutral"
       }
@@ -309,12 +309,12 @@
       "price": {
         "ticker": "SNDK",
         "provider": "yfinance",
-        "last": 85.59,
-        "last_date": "2026-12-11",
+        "last": 84.16,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 8,
-        "pct_off_6mo_high": -70.9,
-        "ret_1m_pct": -27.0,
-        "ret_3m_pct": -55.3,
+        "pct_off_6mo_high": -71.4,
+        "ret_1m_pct": -16.8,
+        "ret_3m_pct": -58.3,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -327,12 +327,12 @@
       "price": {
         "ticker": "CIFR",
         "provider": "yfinance",
-        "last": 6.62,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -78.0,
-        "ret_1m_pct": -7.4,
-        "ret_3m_pct": -56.1,
+        "last": 6.39,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 6,
+        "pct_off_6mo_high": -78.8,
+        "ret_1m_pct": -2.2,
+        "ret_3m_pct": -62.2,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -345,12 +345,12 @@
       "price": {
         "ticker": "HOOD",
         "provider": "yfinance",
-        "last": 67.13,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 9,
-        "pct_off_6mo_high": -47.0,
-        "ret_1m_pct": -17.5,
-        "ret_3m_pct": -39.2,
+        "last": 65.12,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 6,
+        "pct_off_6mo_high": -48.6,
+        "ret_1m_pct": -9.6,
+        "ret_3m_pct": -40.7,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -373,12 +373,12 @@
       "price": {
         "ticker": "AMD",
         "provider": "yfinance",
-        "last": 420.28,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 17,
-        "pct_off_6mo_high": -36.2,
-        "ret_1m_pct": -28.2,
-        "ret_3m_pct": -16.6,
+        "last": 409.26,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 13,
+        "pct_off_6mo_high": -37.9,
+        "ret_1m_pct": -18.8,
+        "ret_3m_pct": -24.9,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -391,14 +391,14 @@
       "price": {
         "ticker": "RKLB",
         "provider": "yfinance",
-        "last": 55.84,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 20,
-        "pct_off_6mo_high": -49.8,
-        "ret_1m_pct": -12.8,
-        "ret_3m_pct": -12.1,
-        "above_sma50": false,
-        "stage": "downtrend/basing"
+        "last": 60.35,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 26,
+        "pct_off_6mo_high": -45.8,
+        "ret_1m_pct": 5.2,
+        "ret_3m_pct": -11.0,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -409,12 +409,12 @@
       "price": {
         "ticker": "INTC",
         "provider": "yfinance",
-        "last": 54.65,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 6,
-        "pct_off_6mo_high": -61.6,
-        "ret_1m_pct": -10.7,
-        "ret_3m_pct": -43.7,
+        "last": 52.02,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 3,
+        "pct_off_6mo_high": -63.5,
+        "ret_1m_pct": -6.2,
+        "ret_3m_pct": -52.2,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -427,12 +427,12 @@
       "price": {
         "ticker": "POET",
         "provider": "yfinance",
-        "last": 3.91,
-        "last_date": "2026-12-11",
+        "last": 3.75,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 6,
-        "pct_off_6mo_high": -74.1,
-        "ret_1m_pct": -25.0,
-        "ret_3m_pct": -45.8,
+        "pct_off_6mo_high": -71.6,
+        "ret_1m_pct": -19.5,
+        "ret_3m_pct": -50.0,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -455,12 +455,12 @@
       "price": {
         "ticker": "JBL",
         "provider": "yfinance",
-        "last": 233.01,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 9,
-        "pct_off_6mo_high": -45.7,
-        "ret_1m_pct": -10.4,
-        "ret_3m_pct": -21.3,
+        "last": 238.5,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 12,
+        "pct_off_6mo_high": -44.4,
+        "ret_1m_pct": -3.3,
+        "ret_3m_pct": -19.4,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -473,12 +473,12 @@
       "price": {
         "ticker": "TSEM",
         "provider": "yfinance",
-        "last": 128.85,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 9,
-        "pct_off_6mo_high": -59.7,
-        "ret_1m_pct": -18.4,
-        "ret_3m_pct": -34.0,
+        "last": 125.12,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 7,
+        "pct_off_6mo_high": -60.9,
+        "ret_1m_pct": -6.2,
+        "ret_3m_pct": -42.9,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -491,12 +491,12 @@
       "price": {
         "ticker": "RDDT",
         "provider": "yfinance",
-        "last": 94.78,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 8,
-        "pct_off_6mo_high": -54.4,
-        "ret_1m_pct": -4.8,
-        "ret_3m_pct": -40.6,
+        "last": 93.47,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 7,
+        "pct_off_6mo_high": -55.1,
+        "ret_1m_pct": 0.6,
+        "ret_3m_pct": -38.8,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -509,12 +509,12 @@
       "price": {
         "ticker": "ORCL",
         "provider": "yfinance",
-        "last": 97.18,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 5,
-        "pct_off_6mo_high": -50.2,
-        "ret_1m_pct": -23.5,
-        "ret_3m_pct": -30.8,
+        "last": 106.88,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 15,
+        "pct_off_6mo_high": -43.8,
+        "ret_1m_pct": -10.3,
+        "ret_3m_pct": -29.0,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -527,12 +527,12 @@
       "price": {
         "ticker": "AEHR",
         "provider": "yfinance",
-        "last": 44.78,
-        "last_date": "2026-12-11",
+        "last": 44.01,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -69.6,
-        "ret_1m_pct": -26.6,
-        "ret_3m_pct": -45.1,
+        "pct_off_6mo_high": -70.1,
+        "ret_1m_pct": -13.7,
+        "ret_3m_pct": -51.4,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -545,12 +545,12 @@
       "price": {
         "ticker": "HIMS",
         "provider": "yfinance",
-        "last": 12.91,
-        "last_date": "2026-12-11",
+        "last": 11.7,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 0,
-        "pct_off_6mo_high": -66.9,
-        "ret_1m_pct": -34.6,
-        "ret_3m_pct": -53.6,
+        "pct_off_6mo_high": -70.0,
+        "ret_1m_pct": -37.0,
+        "ret_3m_pct": -58.0,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -563,12 +563,12 @@
       "price": {
         "ticker": "TSLA",
         "provider": "yfinance",
-        "last": 349.17,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 38,
-        "pct_off_6mo_high": -19.3,
-        "ret_1m_pct": -12.1,
-        "ret_3m_pct": -2.1,
+        "last": 369.26,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 53,
+        "pct_off_6mo_high": -14.7,
+        "ret_1m_pct": -2.8,
+        "ret_3m_pct": 0.8,
         "above_sma50": false,
         "stage": "range/neutral"
       }
@@ -581,12 +581,12 @@
       "price": {
         "ticker": "MTSI",
         "provider": "yfinance",
-        "last": 228.48,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 21,
-        "pct_off_6mo_high": -43.1,
-        "ret_1m_pct": -7.0,
-        "ret_3m_pct": -4.8,
+        "last": 239.69,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 26,
+        "pct_off_6mo_high": -40.3,
+        "ret_1m_pct": 8.7,
+        "ret_3m_pct": -8.9,
         "above_sma50": false,
         "stage": "range/neutral"
       }
@@ -599,12 +599,12 @@
       "price": {
         "ticker": "WULF",
         "provider": "yfinance",
-        "last": 9.24,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 1,
-        "pct_off_6mo_high": -69.0,
-        "ret_1m_pct": -29.1,
-        "ret_3m_pct": -36.2,
+        "last": 9.16,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 4,
+        "pct_off_6mo_high": -69.3,
+        "ret_1m_pct": -22.9,
+        "ret_3m_pct": -44.4,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -617,12 +617,12 @@
       "price": {
         "ticker": "EWY",
         "provider": "yfinance",
-        "last": 142.39,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 20,
-        "pct_off_6mo_high": -35.5,
-        "ret_1m_pct": -2.1,
-        "ret_3m_pct": -19.3,
+        "last": 119.96,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -45.7,
+        "ret_1m_pct": -12.1,
+        "ret_3m_pct": -34.2,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -635,12 +635,12 @@
       "price": {
         "ticker": "CRCL",
         "provider": "yfinance",
-        "last": 44.08,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 2,
-        "pct_off_6mo_high": -57.3,
-        "ret_1m_pct": -30.9,
-        "ret_3m_pct": -48.9,
+        "last": 40.99,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 0,
+        "pct_off_6mo_high": -60.3,
+        "ret_1m_pct": -28.9,
+        "ret_3m_pct": -51.8,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -653,12 +653,12 @@
       "price": {
         "ticker": "ALAB",
         "provider": "yfinance",
-        "last": 187.07,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 6,
-        "pct_off_6mo_high": -62.5,
-        "ret_1m_pct": -17.9,
-        "ret_3m_pct": -25.9,
+        "last": 189.74,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 7,
+        "pct_off_6mo_high": -62.0,
+        "ret_1m_pct": -6.2,
+        "ret_3m_pct": -35.4,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -671,12 +671,12 @@
       "price": {
         "ticker": "SMCI",
         "provider": "yfinance",
-        "last": 21.58,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 3,
-        "pct_off_6mo_high": -52.9,
-        "ret_1m_pct": -20.0,
-        "ret_3m_pct": -39.5,
+        "last": 21.31,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 2,
+        "pct_off_6mo_high": -53.5,
+        "ret_1m_pct": -14.9,
+        "ret_3m_pct": -47.2,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -689,12 +689,12 @@
       "price": {
         "ticker": "AAPL",
         "provider": "yfinance",
-        "last": 338.65,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 75,
-        "pct_off_6mo_high": -6.1,
-        "ret_1m_pct": -4.6,
-        "ret_3m_pct": 2.2,
+        "last": 328.77,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 63,
+        "pct_off_6mo_high": -8.9,
+        "ret_1m_pct": -6.8,
+        "ret_3m_pct": -2.4,
         "above_sma50": false,
         "stage": "range/neutral"
       }
@@ -717,12 +717,12 @@
       "price": {
         "ticker": "CRDO",
         "provider": "yfinance",
-        "last": 88.39,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 2,
-        "pct_off_6mo_high": -71.4,
-        "ret_1m_pct": -36.8,
-        "ret_3m_pct": -41.2,
+        "last": 86.0,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -72.1,
+        "ret_1m_pct": -28.8,
+        "ret_3m_pct": -48.9,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -735,12 +735,12 @@
       "price": {
         "ticker": "GFS",
         "provider": "yfinance",
-        "last": 36.91,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 5,
-        "pct_off_6mo_high": -59.3,
-        "ret_1m_pct": -13.4,
-        "ret_3m_pct": -13.7,
+        "last": 36.06,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 4,
+        "pct_off_6mo_high": -60.3,
+        "ret_1m_pct": -8.5,
+        "ret_3m_pct": -21.3,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -753,12 +753,12 @@
       "price": {
         "ticker": "SNAP",
         "provider": "yfinance",
-        "last": 5.41,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 44,
-        "pct_off_6mo_high": -21.0,
-        "ret_1m_pct": 3.6,
-        "ret_3m_pct": -7.2,
+        "last": 5.2,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 36,
+        "pct_off_6mo_high": -24.0,
+        "ret_1m_pct": 2.3,
+        "ret_3m_pct": -7.9,
         "above_sma50": false,
         "stage": "range/neutral"
       }
@@ -771,12 +771,12 @@
       "price": {
         "ticker": "VLN",
         "provider": "yfinance",
-        "last": 1.3,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 9,
-        "pct_off_6mo_high": -50.9,
-        "ret_1m_pct": -9.7,
-        "ret_3m_pct": -18.2,
+        "last": 1.22,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 3,
+        "pct_off_6mo_high": -51.2,
+        "ret_1m_pct": -15.6,
+        "ret_3m_pct": -25.5,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -789,14 +789,14 @@
       "price": {
         "ticker": "OSS",
         "provider": "yfinance",
-        "last": 4.92,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -76.2,
-        "ret_1m_pct": 4.2,
-        "ret_3m_pct": -42.9,
-        "above_sma50": false,
-        "stage": "downtrend/basing"
+        "last": 5.95,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 14,
+        "pct_off_6mo_high": -69.3,
+        "ret_1m_pct": 41.6,
+        "ret_3m_pct": -34.4,
+        "above_sma50": true,
+        "stage": "extended/parabolic"
       }
     },
     {
@@ -807,12 +807,12 @@
       "price": {
         "ticker": "PLTR",
         "provider": "yfinance",
-        "last": 179.83,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 69,
-        "pct_off_6mo_high": -15.5,
-        "ret_1m_pct": 4.8,
-        "ret_3m_pct": 4.2,
+        "last": 179.03,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 68,
+        "pct_off_6mo_high": -15.9,
+        "ret_1m_pct": 11.6,
+        "ret_3m_pct": 1.6,
         "above_sma50": false,
         "stage": "range/neutral"
       }
@@ -825,12 +825,12 @@
       "price": {
         "ticker": "LPTH",
         "provider": "yfinance",
-        "last": 6.05,
-        "last_date": "2026-12-11",
+        "last": 6.07,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 10,
-        "pct_off_6mo_high": -64.2,
-        "ret_1m_pct": -16.1,
-        "ret_3m_pct": -34.9,
+        "pct_off_6mo_high": -64.0,
+        "ret_1m_pct": -1.4,
+        "ret_3m_pct": -39.9,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -843,12 +843,12 @@
       "price": {
         "ticker": "ARM",
         "provider": "yfinance",
-        "last": 156.95,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 4,
-        "pct_off_6mo_high": -65.3,
-        "ret_1m_pct": -21.4,
-        "ret_3m_pct": -35.1,
+        "last": 160.47,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 5,
+        "pct_off_6mo_high": -64.6,
+        "ret_1m_pct": -8.3,
+        "ret_3m_pct": -39.4,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -861,12 +861,12 @@
       "price": {
         "ticker": "VPG",
         "provider": "yfinance",
-        "last": 47.83,
-        "last_date": "2026-12-11",
+        "last": 47.11,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -68.5,
-        "ret_1m_pct": -9.6,
-        "ret_3m_pct": -21.0,
+        "pct_off_6mo_high": -69.0,
+        "ret_1m_pct": -1.8,
+        "ret_3m_pct": -24.1,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -889,12 +889,12 @@
       "price": {
         "ticker": "IBKR",
         "provider": "yfinance",
-        "last": 77.12,
-        "last_date": "2026-12-11",
+        "last": 77.07,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 23,
-        "pct_off_6mo_high": -21.9,
-        "ret_1m_pct": -5.2,
-        "ret_3m_pct": -13.2,
+        "pct_off_6mo_high": -22.0,
+        "ret_1m_pct": -1.7,
+        "ret_3m_pct": -12.8,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -917,12 +917,12 @@
       "price": {
         "ticker": "FLNC",
         "provider": "yfinance",
-        "last": 5.0,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -81.2,
-        "ret_1m_pct": 5.6,
-        "ret_3m_pct": -46.2,
+        "last": 5.34,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 8,
+        "pct_off_6mo_high": -79.9,
+        "ret_1m_pct": 24.5,
+        "ret_3m_pct": -30.3,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -935,12 +935,12 @@
       "price": {
         "ticker": "FN",
         "provider": "yfinance",
-        "last": 332.9,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 18,
-        "pct_off_6mo_high": -48.9,
-        "ret_1m_pct": -5.9,
-        "ret_3m_pct": -11.2,
+        "last": 327.23,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 17,
+        "pct_off_6mo_high": -47.7,
+        "ret_1m_pct": 5.2,
+        "ret_3m_pct": -14.1,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -953,12 +953,12 @@
       "price": {
         "ticker": "SLNH",
         "provider": "yfinance",
-        "last": 0.29,
-        "last_date": "2026-12-11",
+        "last": 0.3,
+        "last_date": "2026-12-15",
         "range_pos_6mo_pct": 1,
-        "pct_off_6mo_high": -84.7,
-        "ret_1m_pct": -45.3,
-        "ret_3m_pct": -74.3,
+        "pct_off_6mo_high": -83.9,
+        "ret_1m_pct": -34.0,
+        "ret_3m_pct": -74.5,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -971,12 +971,12 @@
       "price": {
         "ticker": "BMNR",
         "provider": "yfinance",
-        "last": 11.31,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 2,
-        "pct_off_6mo_high": -60.8,
-        "ret_1m_pct": -38.7,
-        "ret_3m_pct": -52.1,
+        "last": 11.05,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -61.7,
+        "ret_1m_pct": -32.1,
+        "ret_3m_pct": -53.8,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -989,12 +989,12 @@
       "price": {
         "ticker": "ETOR",
         "provider": "yfinance",
-        "last": 17.73,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 1,
-        "pct_off_6mo_high": -58.1,
-        "ret_1m_pct": -21.1,
-        "ret_3m_pct": -38.1,
+        "last": 17.13,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 0,
+        "pct_off_6mo_high": -59.5,
+        "ret_1m_pct": -21.6,
+        "ret_3m_pct": -38.7,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -1007,12 +1007,12 @@
       "price": {
         "ticker": "WYFI",
         "provider": "yfinance",
-        "last": 8.51,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 7,
-        "pct_off_6mo_high": -81.8,
-        "ret_1m_pct": -17.7,
-        "ret_3m_pct": -49.4,
+        "last": 9.35,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 9,
+        "pct_off_6mo_high": -80.1,
+        "ret_1m_pct": 9.1,
+        "ret_3m_pct": -47.6,
         "above_sma50": false,
         "stage": "downtrend/basing"
       }
@@ -1025,12 +1025,12 @@
       "price": {
         "ticker": "XLU",
         "provider": "yfinance",
-        "last": 41.81,
-        "last_date": "2026-12-11",
-        "range_pos_6mo_pct": 37,
-        "pct_off_6mo_high": -10.3,
-        "ret_1m_pct": -4.6,
-        "ret_3m_pct": 1.2,
+        "last": 42.22,
+        "last_date": "2026-12-15",
+        "range_pos_6mo_pct": 42,
+        "pct_off_6mo_high": -9.4,
+        "ret_1m_pct": -4.3,
+        "ret_3m_pct": 1.3,
         "above_sma50": false,
         "stage": "range/neutral"
       }
