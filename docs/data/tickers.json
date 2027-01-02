@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:27:07Z",
+  "generated_at": "2027-01-02T02:25:22Z",
   "source": "yan-labs/serenity-aleabitoreddit (public tweet-mention archive)",
   "disclaimer": "Research/education only. Not financial advice. Not affiliated with Serenity/@aleabitoreddit.",
   "tickers": [
@@ -9,7 +9,16 @@
       "first_seen": "2025-07-21",
       "last_seen": "2026-11-29",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "NBIS",
+        "provider": "yfinance",
+        "last": 85.94,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 5,
+        "pct_off_6mo_high": -69.4,
+        "ret_1m_pct": -16.0,
+        "ret_3m_pct": -64.6,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -28,7 +37,16 @@
       "first_seen": "2025-07-28",
       "last_seen": "2026-11-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "NVDA",
+        "provider": "yfinance",
+        "last": 134.85,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 13,
+        "pct_off_6mo_high": -44.6,
+        "ret_1m_pct": -11.1,
+        "ret_3m_pct": -42.4,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -37,7 +55,16 @@
       "first_seen": "2025-10-25",
       "last_seen": "2026-11-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "LITE",
+        "provider": "yfinance",
+        "last": 605.44,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 25,
+        "pct_off_6mo_high": -47.0,
+        "ret_1m_pct": 3.1,
+        "ret_3m_pct": -44.2,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -46,7 +73,16 @@
       "first_seen": "2025-12-22",
       "last_seen": "2026-11-29",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "AXTI",
+        "provider": "yfinance",
+        "last": 30.65,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 4,
+        "pct_off_6mo_high": -68.7,
+        "ret_1m_pct": -20.3,
+        "ret_3m_pct": -64.3,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -55,7 +91,16 @@
       "first_seen": "2025-12-11",
       "last_seen": "2026-11-29",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "AAOI",
+        "provider": "yfinance",
+        "last": 29.13,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 0,
+        "pct_off_6mo_high": -81.9,
+        "ret_1m_pct": -32.3,
+        "ret_3m_pct": -74.8,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -64,7 +109,16 @@
       "first_seen": "2025-08-31",
       "last_seen": "2026-11-29",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "IREN",
+        "provider": "yfinance",
+        "last": 12.63,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 4,
+        "pct_off_6mo_high": -74.4,
+        "ret_1m_pct": -22.3,
+        "ret_3m_pct": -69.8,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -73,7 +127,16 @@
       "first_seen": "2025-07-03",
       "last_seen": "2026-11-27",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "GOOGL",
+        "provider": "yfinance",
+        "last": 281.25,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 18,
+        "pct_off_6mo_high": -26.8,
+        "ret_1m_pct": -3.6,
+        "ret_3m_pct": -18.1,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -82,7 +145,16 @@
       "first_seen": "2025-07-28",
       "last_seen": "2026-11-27",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "MSFT",
+        "provider": "yfinance",
+        "last": 457.31,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 45,
+        "pct_off_6mo_high": -18.2,
+        "ret_1m_pct": -4.0,
+        "ret_3m_pct": -11.6,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -91,7 +163,16 @@
       "first_seen": "2025-07-28",
       "last_seen": "2026-11-26",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "META",
+        "provider": "yfinance",
+        "last": 703.13,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 70,
+        "pct_off_6mo_high": -9.8,
+        "ret_1m_pct": 8.8,
+        "ret_3m_pct": -3.4,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -100,7 +181,16 @@
       "first_seen": "2025-12-01",
       "last_seen": "2026-11-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "COHR",
+        "provider": "yfinance",
+        "last": 239.46,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 34,
+        "pct_off_6mo_high": -38.8,
+        "ret_1m_pct": -8.1,
+        "ret_3m_pct": -29.0,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -109,7 +199,16 @@
       "first_seen": "2025-07-28",
       "last_seen": "2026-11-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "AMZN",
+        "provider": "yfinance",
+        "last": 270.02,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 72,
+        "pct_off_6mo_high": -6.0,
+        "ret_1m_pct": 2.9,
+        "ret_3m_pct": 7.4,
+        "above_sma50": true,
+        "stage": "early-uptrend"
       }
     },
     {
@@ -118,7 +217,16 @@
       "first_seen": "2025-08-25",
       "last_seen": "2026-11-20",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "MRVL",
+        "provider": "yfinance",
+        "last": 155.54,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 21,
+        "pct_off_6mo_high": -48.4,
+        "ret_1m_pct": 1.1,
+        "ret_3m_pct": -42.9,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -127,7 +235,16 @@
       "first_seen": "2025-09-09",
       "last_seen": "2026-11-18",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "TSM",
+        "provider": "yfinance",
+        "last": 339.09,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 13,
+        "pct_off_6mo_high": -30.4,
+        "ret_1m_pct": -8.5,
+        "ret_3m_pct": -28.3,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -136,7 +253,16 @@
       "first_seen": "2025-09-25",
       "last_seen": "2026-11-27",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "MU",
+        "provider": "yfinance",
+        "last": 680.03,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 24,
+        "pct_off_6mo_high": -38.7,
+        "ret_1m_pct": -5.5,
+        "ret_3m_pct": -36.7,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -145,7 +271,16 @@
       "first_seen": "2025-07-21",
       "last_seen": "2026-11-29",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "CRWV",
+        "provider": "yfinance",
+        "last": 51.57,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 18,
+        "pct_off_6mo_high": -56.1,
+        "ret_1m_pct": -1.0,
+        "ret_3m_pct": -42.5,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -154,7 +289,16 @@
       "first_seen": "2025-09-09",
       "last_seen": "2026-11-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "AVGO",
+        "provider": "yfinance",
+        "last": 386.85,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 70,
+        "pct_off_6mo_high": -10.6,
+        "ret_1m_pct": 13.7,
+        "ret_3m_pct": 8.9,
+        "above_sma50": true,
+        "stage": "early-uptrend"
       }
     },
     {
@@ -163,7 +307,16 @@
       "first_seen": "2025-11-25",
       "last_seen": "2026-11-26",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "SNDK",
+        "provider": "yfinance",
+        "last": 83.77,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 9,
+        "pct_off_6mo_high": -65.7,
+        "ret_1m_pct": -7.0,
+        "ret_3m_pct": -61.0,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -172,7 +325,16 @@
       "first_seen": "2025-09-03",
       "last_seen": "2026-11-04",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "CIFR",
+        "provider": "yfinance",
+        "last": 6.22,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 6,
+        "pct_off_6mo_high": -76.8,
+        "ret_1m_pct": -11.6,
+        "ret_3m_pct": -60.4,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -181,7 +343,16 @@
       "first_seen": "2025-07-02",
       "last_seen": "2026-11-27",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "HOOD",
+        "provider": "yfinance",
+        "last": 69.96,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 13,
+        "pct_off_6mo_high": -44.8,
+        "ret_1m_pct": -7.2,
+        "ret_3m_pct": -37.9,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -200,7 +371,16 @@
       "first_seen": "2025-09-11",
       "last_seen": "2026-11-24",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "AMD",
+        "provider": "yfinance",
+        "last": 466.37,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 33,
+        "pct_off_6mo_high": -29.2,
+        "ret_1m_pct": 1.9,
+        "ret_3m_pct": -26.4,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -209,7 +389,16 @@
       "first_seen": "2025-07-03",
       "last_seen": "2026-11-06",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "RKLB",
+        "provider": "yfinance",
+        "last": 51.95,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 16,
+        "pct_off_6mo_high": -49.1,
+        "ret_1m_pct": -11.3,
+        "ret_3m_pct": -29.7,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -218,7 +407,16 @@
       "first_seen": "2025-09-23",
       "last_seen": "2026-11-06",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "INTC",
+        "provider": "yfinance",
+        "last": 55.52,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 8,
+        "pct_off_6mo_high": -56.4,
+        "ret_1m_pct": -8.2,
+        "ret_3m_pct": -53.5,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -227,7 +425,16 @@
       "first_seen": "2025-12-11",
       "last_seen": "2026-11-08",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "POET",
+        "provider": "yfinance",
+        "last": 3.56,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 5,
+        "pct_off_6mo_high": -64.4,
+        "ret_1m_pct": -23.8,
+        "ret_3m_pct": -54.3,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -246,7 +453,16 @@
       "first_seen": "2025-12-01",
       "last_seen": "2026-11-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "JBL",
+        "provider": "yfinance",
+        "last": 286.92,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 45,
+        "pct_off_6mo_high": -23.9,
+        "ret_1m_pct": 12.1,
+        "ret_3m_pct": -5.7,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -255,7 +471,16 @@
       "first_seen": "2026-02-11",
       "last_seen": "2026-11-29",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "TSEM",
+        "provider": "yfinance",
+        "last": 125.28,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 9,
+        "pct_off_6mo_high": -54.9,
+        "ret_1m_pct": -11.4,
+        "ret_3m_pct": -48.0,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -264,7 +489,16 @@
       "first_seen": "2025-09-14",
       "last_seen": "2026-10-10",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "RDDT",
+        "provider": "yfinance",
+        "last": 104.87,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 16,
+        "pct_off_6mo_high": -49.6,
+        "ret_1m_pct": 7.9,
+        "ret_3m_pct": -29.1,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -273,7 +507,16 @@
       "first_seen": "2025-09-10",
       "last_seen": "2026-11-22",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "ORCL",
+        "provider": "yfinance",
+        "last": 111.04,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 24,
+        "pct_off_6mo_high": -35.0,
+        "ret_1m_pct": 3.6,
+        "ret_3m_pct": -22.0,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -282,7 +525,16 @@
       "first_seen": "2026-01-16",
       "last_seen": "2026-11-03",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "AEHR",
+        "provider": "yfinance",
+        "last": 44.49,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 7,
+        "pct_off_6mo_high": -69.8,
+        "ret_1m_pct": -17.4,
+        "ret_3m_pct": -58.5,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -291,7 +543,16 @@
       "first_seen": "2025-07-07",
       "last_seen": "2026-07-06",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "HIMS",
+        "provider": "yfinance",
+        "last": 12.0,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -69.3,
+        "ret_1m_pct": -20.8,
+        "ret_3m_pct": -58.6,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -300,7 +561,16 @@
       "first_seen": "2025-08-25",
       "last_seen": "2026-11-05",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "TSLA",
+        "provider": "yfinance",
+        "last": 389.99,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 70,
+        "pct_off_6mo_high": -9.4,
+        "ret_1m_pct": -8.1,
+        "ret_3m_pct": 5.2,
+        "above_sma50": true,
+        "stage": "early-uptrend"
       }
     },
     {
@@ -309,7 +579,16 @@
       "first_seen": "2026-01-10",
       "last_seen": "2026-11-20",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "MTSI",
+        "provider": "yfinance",
+        "last": 226.23,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 26,
+        "pct_off_6mo_high": -36.0,
+        "ret_1m_pct": -3.5,
+        "ret_3m_pct": -29.7,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -318,7 +597,16 @@
       "first_seen": "2025-09-03",
       "last_seen": "2026-11-18",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "WULF",
+        "provider": "yfinance",
+        "last": 9.54,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 8,
+        "pct_off_6mo_high": -62.1,
+        "ret_1m_pct": -27.0,
+        "ret_3m_pct": -38.4,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -327,7 +615,16 @@
       "first_seen": "2026-01-25",
       "last_seen": "2026-10-12",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "EWY",
+        "provider": "yfinance",
+        "last": 123.33,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 6,
+        "pct_off_6mo_high": -36.4,
+        "ret_1m_pct": -16.8,
+        "ret_3m_pct": -35.7,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -336,7 +633,16 @@
       "first_seen": "2025-07-03",
       "last_seen": "2026-06-04",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "CRCL",
+        "provider": "yfinance",
+        "last": 43.89,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 7,
+        "pct_off_6mo_high": -57.5,
+        "ret_1m_pct": -12.9,
+        "ret_3m_pct": -46.0,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -345,7 +651,16 @@
       "first_seen": "2025-07-21",
       "last_seen": "2026-09-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "ALAB",
+        "provider": "yfinance",
+        "last": 193.04,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 9,
+        "pct_off_6mo_high": -57.5,
+        "ret_1m_pct": -7.0,
+        "ret_3m_pct": -44.9,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -354,7 +669,16 @@
       "first_seen": "2025-09-09",
       "last_seen": "2026-10-20",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "SMCI",
+        "provider": "yfinance",
+        "last": 25.65,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 20,
+        "pct_off_6mo_high": -44.0,
+        "ret_1m_pct": 0.3,
+        "ret_3m_pct": -41.3,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -363,7 +687,16 @@
       "first_seen": "2026-02-17",
       "last_seen": "2026-11-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "AAPL",
+        "provider": "yfinance",
+        "last": 337.33,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 61,
+        "pct_off_6mo_high": -6.5,
+        "ret_1m_pct": -3.9,
+        "ret_3m_pct": 1.1,
+        "above_sma50": false,
+        "stage": "range/neutral"
       }
     },
     {
@@ -382,7 +715,16 @@
       "first_seen": "2025-07-21",
       "last_seen": "2026-11-07",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "CRDO",
+        "provider": "yfinance",
+        "last": 87.68,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 2,
+        "pct_off_6mo_high": -69.4,
+        "ret_1m_pct": -22.4,
+        "ret_3m_pct": -59.9,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -391,7 +733,16 @@
       "first_seen": "2026-01-19",
       "last_seen": "2026-11-29",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "GFS",
+        "provider": "yfinance",
+        "last": 37.54,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 9,
+        "pct_off_6mo_high": -48.2,
+        "ret_1m_pct": -5.7,
+        "ret_3m_pct": -25.2,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -400,7 +751,16 @@
       "first_seen": "2025-08-23",
       "last_seen": "2026-10-08",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "SNAP",
+        "provider": "yfinance",
+        "last": 5.66,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 54,
+        "pct_off_6mo_high": -17.4,
+        "ret_1m_pct": -2.4,
+        "ret_3m_pct": 1.4,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -409,7 +769,16 @@
       "first_seen": "2026-01-09",
       "last_seen": "2026-05-13",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "VLN",
+        "provider": "yfinance",
+        "last": 1.29,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 14,
+        "pct_off_6mo_high": -42.4,
+        "ret_1m_pct": -12.8,
+        "ret_3m_pct": -32.5,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -418,7 +787,16 @@
       "first_seen": "2025-11-05",
       "last_seen": "2026-05-23",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "OSS",
+        "provider": "yfinance",
+        "last": 5.79,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 15,
+        "pct_off_6mo_high": -65.3,
+        "ret_1m_pct": 6.2,
+        "ret_3m_pct": -33.1,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -427,7 +805,16 @@
       "first_seen": "2025-07-28",
       "last_seen": "2026-10-12",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "PLTR",
+        "provider": "yfinance",
+        "last": 210.54,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 94,
+        "pct_off_6mo_high": -2.6,
+        "ret_1m_pct": 14.5,
+        "ret_3m_pct": 11.5,
+        "above_sma50": true,
+        "stage": "early-uptrend"
       }
     },
     {
@@ -436,7 +823,16 @@
       "first_seen": "2026-01-14",
       "last_seen": "2026-05-25",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "LPTH",
+        "provider": "yfinance",
+        "last": 6.66,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 17,
+        "pct_off_6mo_high": -57.3,
+        "ret_1m_pct": -2.6,
+        "ret_3m_pct": -39.7,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -445,7 +841,16 @@
       "first_seen": "2026-01-22",
       "last_seen": "2026-11-19",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "ARM",
+        "provider": "yfinance",
+        "last": 171.56,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 14,
+        "pct_off_6mo_high": -49.5,
+        "ret_1m_pct": -1.3,
+        "ret_3m_pct": -44.2,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -454,7 +859,16 @@
       "first_seen": "2026-01-20",
       "last_seen": "2026-08-18",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "VPG",
+        "provider": "yfinance",
+        "last": 50.64,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 12,
+        "pct_off_6mo_high": -61.2,
+        "ret_1m_pct": -2.6,
+        "ret_3m_pct": -36.0,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -473,7 +887,16 @@
       "first_seen": "2025-09-16",
       "last_seen": "2026-08-30",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "IBKR",
+        "provider": "yfinance",
+        "last": 77.57,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 25,
+        "pct_off_6mo_high": -21.4,
+        "ret_1m_pct": 1.3,
+        "ret_3m_pct": -12.2,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -492,7 +915,16 @@
       "first_seen": "2025-10-04",
       "last_seen": "2026-10-27",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "FLNC",
+        "provider": "yfinance",
+        "last": 5.81,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 16,
+        "pct_off_6mo_high": -68.3,
+        "ret_1m_pct": -0.9,
+        "ret_3m_pct": -23.7,
+        "above_sma50": true,
+        "stage": "range/neutral"
       }
     },
     {
@@ -501,7 +933,16 @@
       "first_seen": "2026-02-25",
       "last_seen": "2026-11-03",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "FN",
+        "provider": "yfinance",
+        "last": 330.72,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 20,
+        "pct_off_6mo_high": -45.2,
+        "ret_1m_pct": -5.9,
+        "ret_3m_pct": -28.7,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -510,7 +951,16 @@
       "first_seen": "2025-09-27",
       "last_seen": "2026-10-25",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "SLNH",
+        "provider": "yfinance",
+        "last": 0.29,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -79.9,
+        "ret_1m_pct": -32.6,
+        "ret_3m_pct": -72.9,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -519,7 +969,16 @@
       "first_seen": "2025-09-14",
       "last_seen": "2026-03-07",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "BMNR",
+        "provider": "yfinance",
+        "last": 12.71,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 14,
+        "pct_off_6mo_high": -56.0,
+        "ret_1m_pct": -9.5,
+        "ret_3m_pct": -51.6,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -528,7 +987,16 @@
       "first_seen": "2025-08-23",
       "last_seen": "2026-03-26",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "ETOR",
+        "provider": "yfinance",
+        "last": 17.67,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 3,
+        "pct_off_6mo_high": -58.1,
+        "ret_1m_pct": -8.2,
+        "ret_3m_pct": -30.5,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -537,7 +1005,16 @@
       "first_seen": "2025-09-08",
       "last_seen": "2026-10-27",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "WYFI",
+        "provider": "yfinance",
+        "last": 6.28,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 1,
+        "pct_off_6mo_high": -84.6,
+        "ret_1m_pct": -35.6,
+        "ret_3m_pct": -65.0,
+        "above_sma50": false,
+        "stage": "downtrend/basing"
       }
     },
     {
@@ -546,7 +1023,16 @@
       "first_seen": "2026-02-19",
       "last_seen": "2026-05-22",
       "price": {
-        "error": "cannot convert float NaN to integer"
+        "ticker": "XLU",
+        "provider": "yfinance",
+        "last": 42.62,
+        "last_date": "2026-12-31",
+        "range_pos_6mo_pct": 47,
+        "pct_off_6mo_high": -8.6,
+        "ret_1m_pct": -4.2,
+        "ret_3m_pct": 7.0,
+        "above_sma50": false,
+        "stage": "range/neutral"
       }
     }
   ]
